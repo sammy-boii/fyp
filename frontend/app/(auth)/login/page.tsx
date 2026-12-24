@@ -49,7 +49,7 @@ export default function LoginPage() {
     }
 
     startTransition(async () => {
-      const { error } = await login(parsedCredentials.data)
+      const { error } = await login(credentials)
 
       if (error) {
         toast.error(error)

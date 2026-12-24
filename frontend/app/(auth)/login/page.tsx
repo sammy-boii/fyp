@@ -39,6 +39,8 @@ export default function LoginPage() {
 
   async function handleSubmit(evt: React.FormEvent<HTMLFormElement>) {
     evt.preventDefault()
+    toast.error('The servers are temporarily unavailable. Please try again later.')
+    return
 
     const parsedCredentials = loginSchema.safeParse(credentials)
 

@@ -49,6 +49,9 @@ const SignUpPage = () => {
   })
 
   async function onSubmit(formData: TSignUpForm) {
+    toast.error('The servers are temporarily unavailable. Please try again later.')
+    return
+
     const { error } = await signUp(formData)
 
     if (error) {
